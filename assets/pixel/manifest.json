@@ -1,0 +1,38 @@
+{
+  "name": "Pixel Kingdom Medieval Pixel-Art Visual System",
+  "version": "1.0.0",
+  "offlineReady": true,
+  "saveVerPreserved": 11,
+  "palette": {
+    "outline": "#1c130e",
+    "woodLight": "#d48a42",
+    "woodMid": "#9c5621",
+    "woodDark": "#5a2d0c",
+    "woodDeep": "#381a06",
+    "parchmentText": "#fef3c7",
+    "parchmentMuted": "#d6bfa0",
+    "panelInterior": "#231913",
+    "panelCard": "#2d2018",
+    "stoneLight": "#c8c2b6",
+    "stoneMid": "#989184",
+    "stoneDark": "#686258",
+    "roofBlue": "#2b6cb0",
+    "roofRed": "#b83227",
+    "roofPurple": "#7b46a8",
+    "roofTeal": "#1f8a7c",
+    "emeraldBar": "#22c55e"
+  },
+  "references": [
+    "Pixel Art Isometric Castle Design Part1.jpg",
+    "Wooden buttons cartoon interface, game UI elements.jpg",
+    "8-Bit Pixel Display Font for Indie Games.jpg",
+    "Pixel Art Character Sheets for RPG Prototypes.jpg",
+    "download (13).jpg"
+  ],
+  "renderer": {
+    "buildings": "Engine.drawIsoBuilding + PixelArtBuildings (crisp pixel-outline isometric architecture)",
+    "characters": "PixelArtSprites (cached offscreen nearest-neighbor pixel character sprites with fallback)",
+    "props": "Engine.drawEnvProp + PixelArtProps (lantern posts, wells, benches, flower planters, crates, notice boards)",
+    "ui": "Carved wooden frame CSS theme + offline pixel display title art"
+  }
+}
